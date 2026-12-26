@@ -1,0 +1,57 @@
+{
+  "scanned_at": "2026-12-26T16:35:02",
+  "ports": "2121,2222,8080,9200,3389",
+  "elapsed_seconds": 2.03,
+  "results": [
+    {
+      "host": "127.0.0.1",
+      "ip": "127.0.0.1",
+      "port": 2121,
+      "state": "open",
+      "service": "ftp-alt",
+      "banner": "220 (vsFTPd 3.0.5)",
+      "risk": "",
+      "latency_ms": 1.1
+    },
+    {
+      "host": "127.0.0.1",
+      "ip": "127.0.0.1",
+      "port": 2222,
+      "state": "open",
+      "service": "ssh-alt",
+      "banner": "SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.5",
+      "risk": "",
+      "latency_ms": 0.8
+    },
+    {
+      "host": "127.0.0.1",
+      "ip": "127.0.0.1",
+      "port": 3389,
+      "state": "closed",
+      "service": "rdp",
+      "banner": "",
+      "risk": "",
+      "latency_ms": null
+    },
+    {
+      "host": "127.0.0.1",
+      "ip": "127.0.0.1",
+      "port": 8080,
+      "state": "open",
+      "service": "http-proxy",
+      "banner": "HTTP/1.1 200 OK | Server: Apache/2.4.58 (Ubuntu)",
+      "risk": "",
+      "latency_ms": 0.6
+    },
+    {
+      "host": "127.0.0.1",
+      "ip": "127.0.0.1",
+      "port": 9200,
+      "state": "open",
+      "service": "elasticsearch",
+      "banner": "HTTP/1.1 200 OK | X-elastic-product: Elasticsearch",
+      "risk": "Elasticsearch has leaked many databases when left open",
+      "latency_ms": 0.4
+    }
+  ]
+}
