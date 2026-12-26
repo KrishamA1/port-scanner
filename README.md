@@ -2,7 +2,7 @@
 
 **A fast network scanner that finds which "doors" (ports) are open on a computer and identifies the program behind each one. It's built to be safe: it refuses to scan systems on the internet unless you confirm you have permission.**
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-2e7d32) ![Tests](https://img.shields.io/badge/tests-27%20passing-2e7d32) ![asyncio](https://img.shields.io/badge/asyncio-concurrent-0e5e54) ![Safe by default](https://img.shields.io/badge/safe-by%20default-c62828)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white) ![No dependencies](https://img.shields.io/badge/dependencies-none-2e7d32) [![tests](https://github.com/KrishamA1/port-scanner/actions/workflows/tests.yml/badge.svg)](https://github.com/KrishamA1/port-scanner/actions/workflows/tests.yml) ![asyncio](https://img.shields.io/badge/asyncio-concurrent-0e5e54) ![Safe by default](https://img.shields.io/badge/safe-by%20default-c62828)
 
 ```
 Host: 127.0.0.1
